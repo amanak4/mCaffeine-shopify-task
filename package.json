@@ -1,0 +1,27 @@
+{
+  "name": "shopify-product-sync",
+  "version": "1.0.0",
+  "description": "Command-line script to sync products from Excel to Shopify via GraphQL API",
+  "main": "sync-products.js",
+  "type": "module",
+  "scripts": {
+    "start": "node sync-products.js",
+    "sync": "node sync-products.js",
+    "create-sample": "node create-sample-excel.js"
+  },
+  "keywords": [
+    "shopify",
+    "excel",
+    "graphql",
+    "product-sync"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "graphql": "^16.8.1",
+    "graphql-request": "^6.1.0",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.4.0"
+  }
+}
+
